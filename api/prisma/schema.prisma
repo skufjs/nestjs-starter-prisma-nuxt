@@ -1,0 +1,10 @@
+// Таблицы проекта. После правки: make migration-generate NAME=... и make migrate
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
